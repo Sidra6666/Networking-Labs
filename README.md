@@ -135,10 +135,6 @@ Possible next steps:
 
 ## Tools
 
-- EVE-NG / GNS3 (use the platform in which the topology was built)
+- GNS3 (use the platform in which the topology was built)
 - VPCS
 - Wireshark
-
----
-
-**Learning note:** This repository documents a lab exercise and its packet observations. The screenshots are included as evidence of the topology, host addressing, ping test and Wireshark capture.
