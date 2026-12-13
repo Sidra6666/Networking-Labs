@@ -23,7 +23,7 @@ All nine PCs use the `192.168.10.0/24` network and connect to Switch1. The depar
 
 ## Topology
 
-![LAN topology](images/lab-page-1.png)
+![LAN topology](topology.png)
 
 The topology contains one switch and nine VPCS hosts. Each PC is connected to Switch1. The PCs are grouped visually into IT, HR and Management.
 
